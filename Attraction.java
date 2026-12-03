@@ -169,5 +169,3 @@ public abstract class Attraction {
         return "Attraction{id=" + attractionId + ", name='" + attractionName + "'}";
     }
 }
-
-

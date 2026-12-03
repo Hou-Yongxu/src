@@ -195,4 +195,3 @@ public class Park {
         System.out.println("[IO WARNING] Skipping malformed line >> " + line);
     }
 }
-
